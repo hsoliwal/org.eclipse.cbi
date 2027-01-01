@@ -12,11 +12,11 @@
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <jetty-version>12.1.14</jetty-version>
+    <jetty-version>12.1.16</jetty-version>
     <auto-value.version>1.11.1</auto-value.version> <!-- also defined in parent pom for annotation processor -->
     <apache-httpclient-version>4.5.14</apache-httpclient-version>
-    <maven-api-version>3.10.0</maven-api-version>
-    <jackson.version>2.23.0</jackson.version>
+    <maven-api-version>3.10.3</maven-api-version>
+    <jackson.version>2.23.1</jackson.version>
     <jackson.annotation.version>2.23</jackson.annotation.version>
   </properties>
 
@@ -215,7 +215,7 @@
       <dependency> <!-- Required dependency convergence enforcer rule -->
         <groupId>org.codehaus.plexus</groupId>
         <artifactId>plexus-utils</artifactId>
-        <version>4.1.0</version>
+        <version>4.3.0</version>
       </dependency>
       <dependency>
         <groupId>org.codehaus.plexus</groupId> <!-- Required dependency convergence enforcer rule -->
@@ -289,7 +289,7 @@
       <dependency>
         <groupId>org.bouncycastle</groupId>
         <artifactId>bcpg-jdk18on</artifactId>
-        <version>1.86</version>
+        <version>1.87</version>
       </dependency>
 
       <dependency>
@@ -307,7 +307,7 @@
       <dependency>
         <groupId>net.jsign</groupId>
         <artifactId>jsign-core</artifactId>
-        <version>7.6</version>
+        <version>7.7</version>
       </dependency>
       <dependency>
         <groupId>org.apache.logging.log4j</groupId>
@@ -317,7 +317,7 @@
       <dependency>
         <groupId>com.google.auth</groupId>
         <artifactId>google-auth-library-oauth2-http</artifactId>
-        <version>1.57.0</version>
+        <version>1.61.0</version>
       </dependency>
 
       <!-- Dependency scope: test -->
@@ -329,7 +329,7 @@
       <dependency>
         <groupId>org.mockito</groupId>
         <artifactId>mockito-junit-jupiter</artifactId>
-        <version>5.24.0</version>
+        <version>5.25.0</version>
       </dependency>
       <dependency>
         <groupId>com.google.jimfs</groupId>
@@ -339,7 +339,7 @@
       <dependency>
         <groupId>org.mockito</groupId>
         <artifactId>mockito-core</artifactId>
-        <version>5.24.0</version>
+        <version>5.25.0</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
