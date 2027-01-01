@@ -639,6 +639,7 @@ public final class DistributionInstaller {
     }
 
     static final class HttpStatusException extends IOException {
+        private static final long serialVersionUID = 7241168920498958589L;
         final int code;
 
         HttpStatusException(int code, String message) {
